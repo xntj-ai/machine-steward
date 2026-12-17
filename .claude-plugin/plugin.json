@@ -1,7 +1,7 @@
 {
   "name": "machine-steward",
-  "version": "0.2.0",
-  "description": "让 AI 当这台电脑的资源管家（Mac、Windows、Linux）：开工时内存吃紧或发现 AI 留下的残留进程会提醒，经你同意按凭证精确清理。",
+  "version": "0.3.0",
+  "description": "让 AI 当这台电脑的资源管家（Mac、Windows、Linux）：开工时和定时自动关掉 AI 留下的残留进程（MCP 服务、无头浏览器），拿不准的只列出，你自己的软件只提醒；内存吃紧时让 AI 分批干重活。",
   "author": {
     "name": "xntj-ai"
   },
