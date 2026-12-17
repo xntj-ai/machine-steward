@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // machine-steward 桌面扩展：让 Claude 桌面版的普通对话也能管这台电脑。
-// 只做转接：两个工具，背后调 scripts/ 里的同一份脚本（Mac、Linux 是 steward.sh，Windows 是 steward.ps1）。
+// 只做转接：两个工具，背后调 skills/machine-steward/scripts/ 里的同一份脚本（Mac、Linux 是 steward.sh，Windows 是 steward.ps1）。
 // 不依赖任何第三方包；按 MCP 协议在标准输入输出上逐行收发 JSON-RPC。
 'use strict';
 
@@ -8,11 +8,11 @@ const { execFile } = require('child_process');
 const path = require('path');
 const readline = require('readline');
 
-const SCRIPTS_DIR = path.join(__dirname, '..', 'scripts');
+const SCRIPTS_DIR = path.join(__dirname, '..', 'skills', 'machine-steward', 'scripts');
 const IS_WINDOWS = process.platform === 'win32';
 const SCRIPT_TIMEOUT_MS = 90 * 1000;
 const TOKEN_PATTERN = /^\d+:[A-Za-z0-9]+$/;
-const SERVER_INFO = { name: 'machine-steward', version: '0.2.0' };
+const SERVER_INFO = { name: 'machine-steward', version: '0.3.0' };
 
 const TOOLS = [
   {
