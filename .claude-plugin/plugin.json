@@ -1,0 +1,18 @@
+{
+  "name": "machine-steward",
+  "version": "0.2.0",
+  "description": "让 AI 当这台电脑的资源管家（Mac、Windows、Linux）：开工时内存吃紧或发现 AI 留下的残留进程会提醒，经你同意按凭证精确清理。",
+  "author": {
+    "name": "xntj-ai"
+  },
+  "license": "MIT",
+  "keywords": [
+    "macos",
+    "windows",
+    "linux",
+    "memory",
+    "claude-code",
+    "hooks",
+    "resource"
+  ]
+}

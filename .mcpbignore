@@ -1,0 +1,8 @@
+.claude-plugin/
+hooks/
+skills/
+tests/
+*.md
+.gitignore
+.mcpbignore
+dist/

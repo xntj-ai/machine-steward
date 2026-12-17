@@ -1,0 +1,14 @@
+{
+  "name": "machine-steward",
+  "description": "machine-steward：让 AI 当这台电脑的资源管家。",
+  "owner": {
+    "name": "xntj-ai"
+  },
+  "plugins": [
+    {
+      "name": "machine-steward",
+      "source": "./",
+      "description": "让 AI 当这台电脑的资源管家（Mac、Windows、Linux）：开工前自动体检，残留进程经你同意再清理。"
+    }
+  ]
+}

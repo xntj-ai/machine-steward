@@ -1,0 +1,30 @@
+{
+  "manifest_version": "0.2",
+  "name": "machine-steward",
+  "display_name": "machine-steward 电脑管家",
+  "version": "0.2.0",
+  "description": "让 Claude 体检这台电脑的内存，找出 AI 干完活没收尾的残留进程，经你同意后按凭证精确关闭。",
+  "long_description": "两个工具：health_check（只读体检：内存够不够用、最占内存的应用、正在跑的 AI 会话、疑似残留进程）和 close_processes（按凭证关闭进程，必须先经你同意；挂着终端的会话、托管会话的进程、系统进程永远不碰）。体检的是运行桌面版的这台电脑，不是云端沙箱。",
+  "author": { "name": "xntj-ai", "url": "https://github.com/xntj-ai" },
+  "repository": { "type": "git", "url": "https://github.com/xntj-ai/machine-steward" },
+  "homepage": "https://github.com/xntj-ai/machine-steward",
+  "license": "MIT",
+  "keywords": ["memory", "process", "cleanup", "mcp"],
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/server/index.js"],
+      "env": {}
+    }
+  },
+  "tools": [
+    { "name": "health_check", "description": "体检这台电脑：内存够不够用、最占内存的应用、AI 会话、疑似残留进程（只读）" },
+    { "name": "close_processes", "description": "经用户同意后，按体检给出的凭证关闭残留进程" }
+  ],
+  "compatibility": {
+    "platforms": ["darwin", "win32"],
+    "runtimes": { "node": ">=16.0.0" }
+  }
+}
